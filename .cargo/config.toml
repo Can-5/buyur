@@ -1,0 +1,3 @@
+[env]
+# The bindings that come with whisper-rs are used, so that no libclang is needed.
+WHISPER_DONT_GENERATE_BINDINGS = "1"

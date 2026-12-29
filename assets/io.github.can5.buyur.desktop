@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=Buyur
+GenericName=Voice Assistant
+GenericName[tr]=Sesli Yardımcı
+Comment=Use the computer by talking or typing
+Comment[tr]=Bilgisayarı konuşarak ya da yazarak kullan
+Exec=buyur
+Icon=io.github.can5.buyur
+Terminal=false
+Categories=Utility;Accessibility;
+Keywords=voice;assistant;ses;yardımcı;konuş;
+Actions=listen;
+
+[Desktop Action listen]
+Name=Listen
+Name[tr]=Dinle
+Exec=buyur --dinle
